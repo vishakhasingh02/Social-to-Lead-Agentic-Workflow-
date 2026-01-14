@@ -47,7 +47,7 @@ How to Run the Project Locally
 
 `git clone https://github.com/vishakhasingh02/Social-to-Lead-Agentic-Workflow-`
 
-`cd autostream-agent`
+`Social-to-Lead-Agentic-Workflow-`
 
 ### 2\. Create and Activate Virtual Environment
 
